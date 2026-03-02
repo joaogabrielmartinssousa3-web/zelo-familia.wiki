@@ -14,5 +14,5 @@ Clique nos links abaixo para navegar pelas etapas do projeto:
 4.  [[04. Requisitos Funcionais e Não Funcionais]]
 
 ---
-**Grupo 05:** [João Gabriel Martins Sousa / João Victor Martins Sousa]  
+**Grupo 05:** [João Gabriel Martins Sousa / João Victor Martins Sousa/Isadora Celina Pinheiro Froes]  
 **Curso:** Análise e Desenvolvimento de Sistemas 
