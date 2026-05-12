@@ -17,6 +17,7 @@ Clique nos links abaixo para navegar pelas etapas do projeto:
 7.  [[07. Monitoramento: Rastreabilidade]]
 8.  [[08. Modelo de caso de teste]]
 9.  [[09. Modelagem]]
+10.  [[10. Casos de Teste]]
 ---
 **Grupo 05:** [João Gabriel Martins Sousa / João Victor Martins Sousa / Kauã de Andrade Santos Domingos]  
 **Curso:** Análise e Desenvolvimento de Sistemas 
