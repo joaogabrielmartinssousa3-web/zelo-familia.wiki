@@ -1,44 +1,18 @@
-# Modelagem de Teste de API 01 — Particionamento de Equivalência
+# Implementação no Postman — API de Medicamentos
 
 ## Endpoint
-`POST /api/medicamentos`
+`POST http://localhost:8080/api/medicamentos`
 
-## Partições de Equivalência — Dosagem (ml/mg)
-
-| Índice | Partição | Descrição | Resultado Esperado |
-| :--- | :--- | :--- | :--- |
-| **P1** | Dosagem nula ou negativa | Valor menor ou igual a 0 | Dosagem inválida |
-| **P2** | Dosagem válida | Valor entre 1 e 50 | Medicamento registrado com sucesso |
-| **P3** | Dosagem excessiva | Valor maior que 50 | Dosagem excede o limite de segurança |
+## Configuração padrão da requisição ...
 
 ---
+## Caso de Teste 01 — Dosagem inválida
+(Aqui fica o JSON e o código javascript do teste 1)
 
-## Casos de teste
+---
+## Caso de Teste 02 — Sucesso
+(Aqui fica o JSON e o código javascript do teste 2)
 
-### CT01 — Partição P1: Dosagem nula ou negativa
-**Request Body:**
-```json
-{
-  "idIdoso": "idoso-123",
-  "nomeMedicamento": "Paracetamol",
-  "horario": "08:00",
-  "dosagem": 0
-}
-
-
-### CT02 — Partição P2: Dosagem válida
-{
-  "idIdoso": "idoso-123",
-  "nomeMedicamento": "Paracetamol",
-  "horario": "08:00",
-  "dosagem": 15
-}
-
-
-###CT03 — Partição P3: Dosagem excessiva
-{
-  "idIdoso": "idoso-123",
-  "nomeMedicamento": "Paracetamol",
-  "horario": "08:00",
-  "dosagem": 60
-}
+---
+## Caso de Teste 03 — Dosagem excessiva
+(Aqui fica o JSON e o código javascript do teste 3)
