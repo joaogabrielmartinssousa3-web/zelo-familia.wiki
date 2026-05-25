@@ -25,7 +25,6 @@
   "dosagem": 0
 }
 
----
 ### CT02 — Partição P2: Dosagem válida
 
 {
@@ -35,7 +34,6 @@
   "dosagem": 15
 }
 
----
 ### CT03 — Partição P3: Dosagem excessiva
 
 {
