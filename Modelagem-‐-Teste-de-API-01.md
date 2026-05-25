@@ -25,6 +25,7 @@
   "dosagem": 0
 }
 
+
 ### CT02 — Partição P2: Dosagem válida
 {
   "idIdoso": "idoso-123",
@@ -32,6 +33,8 @@
   "horario": "08:00",
   "dosagem": 15
 }
+
+
 ###CT03 — Partição P3: Dosagem excessiva
 {
   "idIdoso": "idoso-123",
