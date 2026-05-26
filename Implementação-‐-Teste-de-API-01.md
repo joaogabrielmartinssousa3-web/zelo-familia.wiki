@@ -16,7 +16,7 @@
 ### Body (Request JSON)
 ```json
 {
-  "idIdoso": "idoso-123",
+  "idUsuário": "idoso-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 0
@@ -42,7 +42,7 @@ pm.test("Mensagem de erro de dosagem nula", function () {
 ### Body (Request JSON)
 ```json
 {
-  "idIdoso": "idoso-123",
+  "idUsuário": "Usuário-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 15
@@ -68,7 +68,7 @@ pm.test("Mensagem de sucesso no registro", function () {
 ### Body (Request JSON)
 ```json
 {
-  "idIdoso": "idoso-123",
+  "idUsuário": "Usuário-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 60
