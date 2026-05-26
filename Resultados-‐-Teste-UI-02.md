@@ -31,9 +31,9 @@ Os ficheiros listados abaixo foram gerados automaticamente pelo motor do Robot F
 
 | Arquivo | Descrição | Link para o Repositório |
 | :--- | :--- | :--- |
-| `report_usuarios.html` | Resumo executivo visual da execução dos testes | [Abrir report_usuarios.html](./report_usuarios.html) |
-| `log_usuarios.html` | Log detalhado passo a passo das keywords | [Abrir log_usuarios.html](./log_usuarios.html) |
-| `output_usuarios.xml` | Resultado bruto estruturado em formato XML | [Abrir output_usuarios.xml](./output_usuarios.xml) |
+| `report_usuarios.html` | Resumo executivo visual da execução dos testes | [Abrir report_usuarios.html](https://github.com/joaogabrielmartinssousa3-web/zelo-familia/blob/main/report_usuarios.html) |
+| `log_usuarios.html` | Log detalhado passo a passo das keywords | [Abrir log_usuarios.html](https://github.com/joaogabrielmartinssousa3-web/zelo-familia/blob/main/log_usuarios.html) |
+| `output_usuarios.xml` | Resultado bruto estruturado em formato XML | [Abrir output_usuarios.xml](https://github.com/joaogabrielmartinssousa3-web/zelo-familia/blob/main/output_usuarios.xml) |
 
 ---
 
