@@ -1,7 +1,7 @@
 # Documentação da API — Cadastro de Idosos
 
 ## Endpoint
-`POST /api/idosos`
+`POST /api/Usuários`
 
 ## Descrição
 Responsável pelo cadastro de idosos vinculados ao perfil da família no sistema Zelo-Família.
@@ -23,13 +23,13 @@ Responsável pelo cadastro de idosos vinculados ao perfil da família no sistema
 
 ## Respostas
 
-### 201 — Idoso cadastrado com sucesso
+### 201 — Usuário cadastrado com sucesso
 ```json
 {
   "status": "sucesso",
-  "mensagem": "Idoso cadastrado com sucesso",
+  "mensagem": "Usuário cadastrado com sucesso",
   "dados": {
-    "idIdoso": "idoso-789",
+    "idUsuário": "Usuário-789",
     "nome": "Carlos Silva",
     "idade": 12
   }
