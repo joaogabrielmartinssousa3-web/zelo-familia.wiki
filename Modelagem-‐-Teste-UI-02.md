@@ -1,7 +1,10 @@
-# Modelagem de Teste Web 02 — Tabela de Decisão
+# Modelagem de Teste de Interface (UI) — Tabela de Decisão
 
-## Interface Alvo
-Tela de Cadastro de Usuário (Zelo-Família Front-end)
+## Tela Alvo
+Formulário de Cadastro de Usuários (Interface Zelo-Família)
+
+## Técnica Utilizada
+**Tabela de Decisão** aplicada aos campos de entrada visual da interface do usuário (Front-end).
 
 ## Tabela de Decisão
 
@@ -15,29 +18,14 @@ Tela de Cadastro de Usuário (Zelo-Família Front-end)
 
 ## Casos de Teste Derivados da Tabela de Decisão
 
-### CT01 — Validação de Sucesso (Todas as regras válidas)
-| Campo | Valor |
-| :--- | :--- |
-| **Nome** | Carlos Silva |
-| **Idade** | 65 |
+### CT01 — Validação Visual de Cadastro Válido
+* **Ação do Usuário:** Preencher o nome com "Carlos Silva", digitar `65` no campo "Idade" e clicar em Salvar.
+* **Resultado Esperado:** A interface deve processar as informações, exibir uma mensagem verde de "Cadastro realizado com sucesso." e limpar os campos do formulário.
 
-**Resultado esperado:**
-Cadastro realizado com sucesso.
+### CT02 — Validação Visual de Nome Obrigatório
+* **Ação do Usuário:** Deixar o campo "Nome" totalmente em branco, digitar `65` no campo "Idade" e clicar em Salvar.
+* **Resultado Esperado:** A interface deve impedir o envio e exibir o alerta visual "Nome obrigatório." logo abaixo do campo.
 
-### CT02 — Validação da Regra R1 (Nome não preenchido)
-| Campo | Valor |
-| :--- | :--- |
-| **Nome** | *(vazio)* |
-| **Idade** | 65 |
-
-**Resultado esperado:**
-Nome obrigatório.
-
-### CT03 — Validação da Regra R2 (Idade menor que 12 anos)
-| Campo | Valor |
-| :--- | :--- |
-| **Nome** | Carlos Silva |
-| **Idade** | 11 |
-
-**Resultado esperado:**
-Idade mínima insuficiente.
+### CT03 — Validação Visual de Idade Mínima Insuficiente
+* **Ação do Usuário:** Preencher o nome com "Carlos Silva", digitar `11` no campo "Idade" e clicar em Salvar.
+* **Resultado Esperado:** A interface deve bloquear a ação e exibir a mensagem de erro "Idade mínima insuficiente." na cor vermelha.
