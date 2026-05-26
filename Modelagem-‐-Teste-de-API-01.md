@@ -19,7 +19,7 @@
 **Request Body:**
 ```json
 {
-  "idIdoso": "idoso-123",
+  "idUsuário": "Usuário-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 0
@@ -33,7 +33,7 @@ Dosagem inválida
 **Request Body:**
 ```json
 {
-  "idIdoso": "idoso-123",
+  "idUsuário": "Usuário-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 15
@@ -47,7 +47,7 @@ Medicamento registrado com sucesso
 **Request Body:**
 ```json
 {
-  "idIdoso": "idoso-123",
+  "idUsuário": "Usuário-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 60
