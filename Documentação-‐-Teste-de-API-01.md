@@ -13,7 +13,7 @@ Responsável por registrar a dosagem e o horário dos medicamentos que o idoso d
 ### Body
 ```json
 {
-  "idIdoso": "string",
+  "idUsuário": "string",
   "nomeMedicamento": "string",
   "horario": "string",
   "dosagem": "number"
