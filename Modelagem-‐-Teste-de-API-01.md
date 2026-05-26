@@ -24,15 +24,35 @@
   "horario": "08:00",
   "dosagem": 0
 }
+```
+
+**Resultado esperado:**
+Dosagem inválida
+
+### CT02 — Partição P2: Dosagem válida
+**Request Body:**
+```json
 {
   "idIdoso": "idoso-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 15
 }
+```
+
+**Resultado esperado:**
+Medicamento registrado com sucesso
+
+### CT03 — Partição P3: Dosagem excessiva
+**Request Body:**
+```json
 {
   "idIdoso": "idoso-123",
   "nomeMedicamento": "Paracetamol",
   "horario": "08:00",
   "dosagem": 60
 }
+```
+
+**Resultado esperado:**
+Dosagem excede o limite de segurança
