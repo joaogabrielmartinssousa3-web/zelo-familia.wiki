@@ -20,5 +20,5 @@ Clique nos links abaixo para navegar pelas etapas do projeto:
 10.  [[10. Modelagem]]
 11.  [[11. Casos de Teste]]
 ---
-**Grupo 05:** [João Gabriel Martins Sousa / João Victor Martins Sousa / Kauã de Andrade Santos Domingos]  
+**Grupo 05:** [João Gabriel Martins Sousa / João Victor Martins Sousa / Kauã de Andrade Santos Domingos / Guilherme di Carlo Figueiredo Fonseca]  
 **Curso:** Análise e Desenvolvimento de Sistemas 
