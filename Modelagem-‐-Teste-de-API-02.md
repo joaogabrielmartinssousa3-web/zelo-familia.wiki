@@ -1,7 +1,7 @@
 # Modelagem de Teste de API 02 — Análise de Valor de Borda (BVA)
 
 ## Endpoint
-`POST /api/idosos`
+`POST /api/Usuário`
 
 ## Análise de Valor de Borda — Idade Limite (Mínimo: 12 anos)
 
@@ -38,4 +38,4 @@ Idade mínima insuficiente
 ```
 
 **Resultado esperado:**
-Idoso cadastrado com sucesso
+Usuário cadastrado com sucesso
