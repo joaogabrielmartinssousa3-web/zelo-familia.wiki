@@ -28,9 +28,9 @@ Os arquivos listados abaixo foram gerados automaticamente pelo Robot Framework a
 
 | Arquivo | Descrição | Link para o Repositório |
 | :--- | :--- | :--- |
-| `report.html` | Resumo executivo visual da execução dos testes | [Abrir report.html](./report.html) |
-| `log.html` | Log detalhado passo a passo das keywords | [Abrir log.html](./log.html) |
-| `output.xml` | Resultado bruto estruturado em formato XML | [Abrir output.xml](./output.xml) |
+| `report.html` | Resumo executivo visual da execução dos testes | [Abrir report.html](https://github.com/joaogabrielmartinssousa3-web/zelo-familia/blob/main/report.html) |
+| `log.html` | Log detalhado passo a passo das keywords | [Abrir log.html](https://github.com/joaogabrielmartinssousa3-web/zelo-familia/blob/main/log.html) |
+| `output.xml` | Resultado bruto estruturado em formato XML | [Abrir output.xml](https://github.com/joaogabrielmartinssousa3-web/zelo-familia/blob/main/output_medicamentos.xml) |
 
 ## Comando de Execução Utilizado
 ```bash
