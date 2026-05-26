@@ -1,7 +1,7 @@
 # Modelagem de Teste Web 02 — Tabela de Decisão
 
 ## Interface Alvo
-Tela de Cadastro de Idosos (Zelo-Família Front-end)
+Tela de Cadastro de Usuário (Zelo-Família Front-end)
 
 ## Tabela de Decisão
 
