@@ -1,7 +1,7 @@
 # Modelagem de Teste de Interface (UI) — Particionamento de Equivalência
 
 ## Tela Alvo
-Formulário de Cadastro de Idoso (Interface Zelo-Família)
+Formulário de Cadastro de Usuário (Interface Zelo-Família)
 
 ## Técnica Utilizada
 **Particionamento de Equivalência** aplicado aos campos de entrada visual da interface do usuário (Front-end).
