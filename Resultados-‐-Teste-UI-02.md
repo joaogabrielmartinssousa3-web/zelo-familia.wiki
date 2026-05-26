@@ -37,7 +37,7 @@ Os arquivos listados abaixo foram gerados automaticamente pelo Robot Framework a
 
 ## Comando de Execução Utilizado
 ```bash
-robot idosos.robot
+robot Usuários.robot
 ```
 
 ---
