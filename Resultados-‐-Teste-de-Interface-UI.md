@@ -27,7 +27,7 @@
 * **Resultado Esperado:** Foco no campo vazio e alerta visual de "Campo obrigatório".
 * **Resultado Obtido:** A interface **falhou** em validar o campo. O formulário não exibiu nenhum alerta visual, permitiu o clique no botão e disparou uma requisição em branco para a API, resultando em um erro de console.
 * **Status:** ❌ Reprovado
-* **Evidência da Falha:** * *Log do Console do Navegador:* `POST /api/idosos net::ERR_BAD_REQUEST 400`
+* **Evidência da Falha:** * *Log do Console do Navegador:* `POST /api/Usuários net::ERR_BAD_REQUEST 400`
   * *Comportamento visual:* A tela congelou sem dar feedback ao usuário de que o campo estava faltando.
 
 ---
