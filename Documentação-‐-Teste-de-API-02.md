@@ -1,4 +1,4 @@
-# Documentação da API — Cadastro de Idosos
+# Documentação da API — Cadastro de Usuário
 
 ## Endpoint
 `POST /api/Usuários`
