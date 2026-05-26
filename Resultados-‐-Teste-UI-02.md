@@ -31,8 +31,8 @@ Os arquivos listados abaixo foram gerados automaticamente pelo Robot Framework a
 
 | Arquivo | Descrição | Link para o Repositório |
 | :--- | :--- | :--- |
-| `report.html` | Resumo executivo visual da execução dos testes | [Abrir report.html](./report.html) |
-| `log.html` | Log detalhado passo a passo das keywords | [Abrir log.html](./log.html) |
+| `report.html` | Resumo executivo visual da execução dos testes | [Abrir report_usuarios.html](./report_usuarios.html) |
+| `log.html` | Log detalhado passo a passo das keywords | [Abrir llog_usuarios.html](./log_usuarios.html) |
 | `output.xml` | Resultado bruto estruturado em formato XML | [Abrir output.xml](./output.xml) |
 
 ## Comando de Execução Utilizado
