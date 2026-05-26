@@ -7,7 +7,7 @@ Tela de Cadastro de Medicamentos (Zelo-Família Front-end)
 
 | Condição / Regra | CT01 | CT02 | CT03 | CT04 |
 | :--- | :---: | :---: | :---: | :---: |
-| **R1 — Idoso preenchido** | S | N | S | S |
+| **R1 — Usuário preenchido** | S | N | S | S |
 | **R2 — Medicamento preenchido** | S | S | N | S |
 | **R3 — Dosagem válida (>0)** | S | S | S | N |
 | **Resultado esperado** | Cadastro realizado | Idoso obrigatório | Nome obrigatório | Dosagem inválida |
@@ -19,27 +19,27 @@ Tela de Cadastro de Medicamentos (Zelo-Família Front-end)
 ### CT01 — Validação de Sucesso (Todas as regras válidas)
 | Campo | Valor |
 | :--- | :--- |
-| **Idoso** | Carlos Silva |
+| **Usuário** | Carlos Silva |
 | **Medicamento** | Paracetamol |
 | **Dosagem** | 15 |
 
 **Resultado esperado:**
 Cadastro realizado com sucesso.
 
-### CT02 — Validação da Regra R1 (Idoso não preenchido)
+### CT02 — Validação da Regra R1 (Usuário não preenchido)
 | Campo | Valor |
 | :--- | :--- |
-| **Idoso** | *(vazio)* |
+| **Usuário* | *(vazio)* |
 | **Medicamento** | Paracetamol |
 | **Dosagem** | 15 |
 
 **Resultado esperado:**
-Idoso obrigatório.
+Usuário obrigatório.
 
 ### CT03 — Validação da Regra R2 (Medicamento não preenchido)
 | Campo | Valor |
 | :--- | :--- |
-| **Idoso** | Carlos Silva |
+| **Usuário** | Carlos Silva |
 | **Medicamento** | *(vazio)* |
 | **Dosagem** | 15 |
 
@@ -49,7 +49,7 @@ Nome do medicamento obrigatório.
 ### CT04 — Validação da Regra R3 (Dosagem zerada ou negativa)
 | Campo | Valor |
 | :--- | :--- |
-| **Idoso** | Carlos Silva |
+| **Usuário** | Carlos Silva |
 | **Medicamento** | Paracetamol |
 | **Dosagem** | 0 |
 
