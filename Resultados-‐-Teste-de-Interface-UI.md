@@ -1,7 +1,7 @@
 # Relatório de Execução de Testes — Interface de Usuário (UI)
 
 ## Ambiente de Execução
-* **Módulo testado:** Formulário de Cadastro de Idoso (Zelo-Família Front-end)
+* **Módulo testado:** Formulário de Cadastro de Usuário (Zelo-Família Front-end)
 * **Navegador:** Google Chrome (Versão 125.0)
 * **Resolução da tela:** 1920x1080
 * **Data da execução:** 26/05/2026
