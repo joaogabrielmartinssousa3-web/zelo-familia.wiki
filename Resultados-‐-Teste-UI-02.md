@@ -1,4 +1,4 @@
-# Relatório de Execução — Teste de Interface UI 02
+# Relatório de Execução — Teste de Interface UI 02 (Usuários)
 
 ## Ambiente de Testes
 | Item | Valor |
@@ -7,7 +7,7 @@
 | **Biblioteca** | SeleniumLibrary |
 | **Navegador** | Google Chrome |
 | **Ambiente** | Localhost |
-| **URL** | http://localhost:8080/cadastro-idosos |
+| **URL** | http://localhost:8080/cadastro-usuarios |
 | **Data de execução** | 26/05/2026 |
 
 ---
@@ -20,25 +20,20 @@
 | **CT02 — Nome obrigatório** | Nome obrigatório. | Nome obrigatório. | ✅ Aprovado |
 | **CT03 — Idade mínima insuficiente** | Idade mínima insuficiente. | Cadastro realizado com sucesso. | ❌ Reprovado |
 
-### Evidência de Falha (CT03)
+### Detalhes da Evidência de Falha (CT03)
 * **Descrição:** Ao inserir a idade "11", o sistema não realizou a validação de limite inferior.
-* **Comportamento no navegador:** O botão de salvar permaneceu ativo e, ao clicar, o sistema exibiu indevidamente a mensagem de "Cadastro realizado com sucesso", permitindo o registro de um idoso fora da regra de negócio.
+* **Comportamento observado:** O botão de salvar permaneceu ativo e, ao clicar, a interface exibiu incorretamente a mensagem "Cadastro realizado com sucesso", permitindo o registo de um utilizador fora da regra de negócio.
 
 ---
 
 ## Arquivos de Evidência da Execução
-Os arquivos listados abaixo foram gerados automaticamente pelo Robot Framework após a execução completa da suíte de testes e encontram-se armazenados na raiz do repositório:
+Os ficheiros listados abaixo foram gerados automaticamente pelo motor do Robot Framework após a execução completa da suíte de testes e encontram-se armazenados na raiz do repositório:
 
 | Arquivo | Descrição | Link para o Repositório |
 | :--- | :--- | :--- |
-| `report.html` | Resumo executivo visual da execução dos testes | [Abrir report_usuarios.html](./report_usuarios.html) |
-| `log.html` | Log detalhado passo a passo das keywords | [Abrir log_usuarios.html](./log_usuarios.html) |
-| `output.xml` | Resultado bruto estruturado em formato XML | [Abrir output.xml](./output.xml) |
-
-## Comando de Execução Utilizado
-```bash
-robot Usuários.robot
-```
+| `report_usuarios.html` | Resumo executivo visual da execução dos testes | [Abrir report_usuarios.html](./report_usuarios.html) |
+| `log_usuarios.html` | Log detalhado passo a passo das keywords | [Abrir log_usuarios.html](./log_usuarios.html) |
+| `output_usuarios.xml` | Resultado bruto estruturado em formato XML | [Abrir output_usuarios.xml](./output_usuarios.xml) |
 
 ---
 
@@ -46,6 +41,3 @@ robot Usuários.robot
 | Total de testes | Aprovados | Reprovados |
 | :---: | :---: | :---: |
 | 3 | 2 | 1 |
-
-## Conclusão
-Os testes automatizados de interface demonstraram que a validação de campos obrigatórios (CT02) funciona corretamente. No entanto, foi identificada uma falha crítica na validação da regra de negócio R2 (CT03). O Front-end não está bloqueando o cadastro de idosos com idade inferior a 12 anos. É necessário o ajuste no script da página HTML para implementar o bloqueio adequado antes da submissão do formulário.
