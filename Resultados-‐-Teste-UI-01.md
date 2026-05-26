@@ -17,7 +17,7 @@
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 | :--- | :--- | :--- | :---: |
 | **CT01 — Cadastro válido** | Cadastro realizado com sucesso. | Cadastro realizado com sucesso. | ✅ Aprovado |
-| **CT02 — Idoso obrigatório** | Idoso obrigatório. | Idoso obrigatório. | ✅ Aprovado |
+| **CT02 — Usuário obrigatório** | Usuário obrigatório. | Usuário obrigatório. | ✅ Aprovado |
 | **CT03 — Medicamento obrigatório** | Nome do medicamento obrigatório. | Nome do medicamento obrigatório. | ✅ Aprovado |
 | **CT04 — Dosagem inválida** | Dosagem inválida. | Dosagem inválida. | ✅ Aprovado |
 
