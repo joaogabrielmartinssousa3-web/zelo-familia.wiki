@@ -7,9 +7,9 @@
 
 | Caso de Teste | Descrição | Resultado Esperado | Resultado Obtido | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| CT01 | Cadastro com sucesso | Redirecionamento | Redirecionamento | ✅ Aprovado |
-| CT02 | Campo obrigatório | Mensagem de erro | Mensagem de erro | ✅ Aprovado |
-| CT03 | Validação de idade | Mensagem de erro | Sucesso (Falha de Validação) | ❌ Falha |
+| CT01 | Cadastro com sucesso | Redirecionamento | Redirecionamento |  Aprovado |
+| CT02 | Campo obrigatório | Mensagem de erro | Mensagem de erro |  Aprovado |
+| CT03 | Validação de idade | Mensagem de erro | Sucesso (Falha de Validação) |  Falha |
 
 ## Evidência da Falha (CT03)
 
