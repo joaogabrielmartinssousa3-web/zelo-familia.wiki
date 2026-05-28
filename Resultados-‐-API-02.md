@@ -1,7 +1,7 @@
 # Relatório de Execução — Interface do Usuário
 
 **Ferramenta:** Navegador Web / Ferramentas de Desenvolvedor
-**Status:** ⚠️ Executado com Falhas (Conforme esperado para validação)
+**Status:**  Executado com Falhas (Conforme esperado para validação)
 
 ## Tabela de Resultados
 
