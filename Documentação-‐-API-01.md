@@ -12,3 +12,11 @@
   "nome": "string",
   "idade": integer
 }
+{ 
+  "status": "sucesso", 
+  "mensagem": "usuário cadastrado" 
+}
+{ 
+  "status": "erro", 
+  "mensagem": "Idade insuficiente" 
+}
