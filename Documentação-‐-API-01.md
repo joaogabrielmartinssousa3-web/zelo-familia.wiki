@@ -10,24 +10,30 @@
 - `Content-Type: application/json`
 
 **Body:**
+
 ```json
 {
   "nome": "string",
   "idade": 0
 }
+```
 
-### Resultados
+### Respostas
 
 **201 — Sucesso**
 
+```json
 {
   "status": "sucesso",
   "mensagem": "usuário cadastrado"
 }
+```
 
 **400 — Erro de Validação**
 
+```json
 {
   "status": "erro",
   "mensagem": "Idade insuficiente"
 }
+```
