@@ -4,19 +4,26 @@
 
 **Descrição:** Responsável pelo cadastro de novos usuários no sistema.
 
-**Requisição:**
-* **Headers:** `Content-Type: application/json`
-* **Body:**
+---
+
+### Requisição
+
+**Headers:**
+* `Content-Type: application/json`
+
+**Body:**
 ```json
 {
   "nome": "string",
-  "idade": integer
+  "idade": 0
 }
-{ 
-  "status": "sucesso", 
-  "mensagem": "usuário cadastrado" 
+
+{
+  "status": "sucesso",
+  "mensagem": "usuário cadastrado"
 }
-{ 
-  "status": "erro", 
-  "mensagem": "Idade insuficiente" 
+
+{
+  "status": "erro",
+  "mensagem": "Idade insuficiente"
 }
