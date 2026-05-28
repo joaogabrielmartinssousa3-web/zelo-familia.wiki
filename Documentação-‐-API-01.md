@@ -4,12 +4,10 @@
 
 **Descrição:** Responsável pelo cadastro de novos usuários no sistema.
 
----
-
 ### Requisição
 
 **Headers:**
-* `Content-Type: application/json`
+- `Content-Type: application/json`
 
 **Body:**
 ```json
@@ -18,10 +16,16 @@
   "idade": 0
 }
 
+### Resultados
+
+**201 — Sucesso**
+
 {
   "status": "sucesso",
   "mensagem": "usuário cadastrado"
 }
+
+**400 — Erro de Validação**
 
 {
   "status": "erro",
