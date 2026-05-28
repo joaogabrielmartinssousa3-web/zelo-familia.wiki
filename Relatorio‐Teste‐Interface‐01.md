@@ -1,7 +1,7 @@
 # Relatório de Execução — Teste de Interface 01
 
 **Data de execução:** 28/05/2026
-**Status do Teste:** ❌ Falha (Execução interrompida por erro de ambiente)
+**Status do Teste:** Falha (Execução interrompida por erro de ambiente)
 
 ## Descrição do Cenário
 O teste visava validar o cadastro de um novo usuário na interface Web utilizando o Robot Framework com SeleniumLibrary.
