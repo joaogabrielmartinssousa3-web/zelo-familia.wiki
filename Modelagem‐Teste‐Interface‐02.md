@@ -1,4 +1,4 @@
-# Modelagem de Teste de Interface 02
+# Modelagem de Teste de Interface — Validação (Teste 02)
 
 **Técnica:** Particionamento de Equivalência.
 Esta técnica foca em validar o comportamento do campo de e-mail ao receber um formato inválido.
