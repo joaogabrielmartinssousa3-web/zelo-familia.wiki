@@ -2,7 +2,7 @@
 
 ### Cenário 01 — Cadastro Válido (Sucesso)
 * *Método:* POST
-* *URL:* http://localhost:8080/api/cuidadores
+* *URL:* http://127.0.0.1:5500/api/cuidadores
 * *Body (JSON):*
 ```json
 {
