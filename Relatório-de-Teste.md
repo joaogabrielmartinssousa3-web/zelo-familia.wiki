@@ -2,7 +2,7 @@
 
 * *Endpoint Testado:* PUT /api/tarefas/:id/concluir
 * *Ambiente:* Local (localhost)
-* *Base URL:* http://localhost:8080
+* *Base URL:*  http://127.0.0.1:5500
 * *Ferramenta de Execução:* Postman Collection Runner
 
 ### Casos de Teste e Evidências
