@@ -2,7 +2,7 @@
 
 ### Configuração da Requisição
 * *Método:* PUT
-* *URL:* http://localhost:8080/api/tarefas/1/concluir
+* *URL:* http://127.0.0.1:5500/api/tarefas/1/concluir
 * *Headers:*
   * Key: Content-Type | Value: application/json
 * *Autenticação:* Não aplicável nesta etapa do projeto.
