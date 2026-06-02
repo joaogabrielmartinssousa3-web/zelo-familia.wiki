@@ -1,4 +1,4 @@
-# Resultados do Teste de Interface — Geração de Relatório
+# Resultados do Teste de Interface — Alerta de Emergência SOS
 
 ## Ambiente de Testes
 
@@ -14,7 +14,7 @@
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 |---|---|---|---|
-| `Validar Geracao de Relatorio` | Alerta "Relatório baixado" exibido | Alerta "Relatório baixado" exibido | Aprovado |
+| `Validar Alerta de Emergencia SOS` | Alerta "SOS ENVIADO!" exibido | Alerta "SOS ENVIADO!" exibido | Aprovado |
 
 ## Arquivos de Evidência da Execução
 
@@ -40,4 +40,6 @@ robot -v BROWSER:headlesschrome testes_zelo_familia.robot
 
 ## Conclusão
 
-O teste automatizado `Validar Geracao de Relatorio` executado utilizando Robot Framework e SeleniumLibrary apresentou conformidade com o comportamento esperado da interface, sem divergências entre o resultado esperado e o resultado obtido.
+O teste automatizado `Validar Alerta de Emergencia SOS` executado utilizando Robot Framework e SeleniumLibrary apresentou conformidade com o comportamento esperado da interface, sem divergências entre o resultado esperado e o resultado obtido.
+
+
